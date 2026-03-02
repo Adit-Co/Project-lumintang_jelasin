@@ -3,10 +3,10 @@ import { Menu, X } from "lucide-react";
 
 const navLinks = [
   { label: "Home", href: "#home" },
-  { label: "Our Story", href: "#story" },
-  { label: "Academic Pillars", href: "#academics" },
-  { label: "Facilities", href: "#gallery" },
-  { label: "Student Life", href: "#stats" },
+  { label: "Kata Motivasi", href: "#story" },
+  { label: "Penjelasan", href: "#academics" },
+  { label: "Dokumentasi", href: "#gallery" },
+  { label: "Peminat", href: "#stats" },
 ];
 
 const Navbar = () => {
@@ -16,7 +16,7 @@ const Navbar = () => {
     <nav className="glass-nav fixed top-0 left-0 right-0 z-50">
       <div className="container mx-auto flex items-center justify-between px-6 py-4">
         <a href="#home" className="font-heading text-2xl font-bold text-gold">
-          Crestwood<span className="text-gold-light"> Academy</span>
+          Selamat <span className="text-gold-light"> Datang </span>
         </a>
 
         {/* Desktop */}

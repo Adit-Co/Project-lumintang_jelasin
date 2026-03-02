@@ -2,24 +2,46 @@ import galleryLab from "@/assets/gallery-lab.jpg";
 import gallerySports from "@/assets/gallery-sports.jpg";
 import galleryEvents from "@/assets/gallery-events.jpg";
 import galleryLibrary from "@/assets/gallery-library.jpg";
+import Robotkiri from "@/assets/Robotkiri.jpg";
 
 const images = [
-  { src: galleryLab, alt: "Students working in the science laboratory", label: "Science Lab" },
-  { src: gallerySports, alt: "Students playing sports on campus", label: "Athletics" },
-  { src: galleryEvents, alt: "Cultural performance in the auditorium", label: "Cultural Events" },
-  { src: galleryLibrary, alt: "Students studying in the modern library", label: "Library" },
+  {
+    src: galleryLab,
+    alt: "Students working in the science laboratory",
+    label: "Foto Full Robot",
+  },
+  {
+    src: gallerySports,
+    alt: "Students playing sports on campus",
+    label: "Stand Alaya",
+  },
+  {
+    src: galleryEvents,
+    alt: "Cultural performance in the auditorium",
+    label: "Line Follower",
+  },
+  {
+    src: galleryLibrary,
+    alt: "Students studying in the modern library",
+    label: "Sumo Bot",
+  },
+  {
+    src: Robotkiri,
+    alt: "Students studying in the modern library",
+    label: "Full Robot",
+  },
 ];
 
 const GallerySection = () => {
   return (
     <section id="gallery" className="bg-background py-24 md:py-32">
-      <div className="container mx-auto px-6">
+      <div className="container mx-auto px-6 " data-aos="fade-down">
         <div className="mx-auto max-w-2xl text-center mb-16">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-gold mb-3">
-            Campus Life
+            Dokumentasi
           </p>
           <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground">
-            Where Every Day Inspires
+            Ini adalah foto dokumentasi
           </h2>
         </div>
 

@@ -1,7 +1,7 @@
 const stats = [
-  { value: "20+", label: "Years of Excellence" },
-  { value: "50+", label: "Extra-curriculars" },
-  { value: "100%", label: "University Placement" },
+  { value: "200+", label: "Jumlah murid yang berkunjung" },
+  { value: "50+", label: "Jumlah stand" },
+  { value: "100%", label: "Persentase Kebahagiaan" },
 ];
 
 const StatsSection = () => {
